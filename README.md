@@ -2,8 +2,16 @@
 
 The native display server, compositor, and window-management subsystem for the SHER OS family.
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
-[![CI](../SHER-Display/actions/workflows/ci.yml/badge.svg)](../SHER-Display/actions/workflows/ci.yml)
+<!-- badges:start -->
+[![License](https://img.shields.io/github/license/Mullassery/SHER-Display)](https://github.com/Mullassery/SHER-Display/blob/main/LICENSE)
+
+[![CI](https://github.com/Mullassery/SHER-Display/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mullassery/SHER-Display/actions/workflows/ci.yml)
+
+[![GitHub Stars](https://img.shields.io/github/stars/Mullassery/SHER-Display?style=social)](https://github.com/Mullassery/SHER-Display/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Mullassery/SHER-Display?style=social)](https://github.com/Mullassery/SHER-Display/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/Mullassery/SHER-Display)](https://github.com/Mullassery/SHER-Display/commits/main)
+[![Open Issues](https://img.shields.io/github/issues/Mullassery/SHER-Display)](https://github.com/Mullassery/SHER-Display/issues)
+<!-- badges:end -->
 
 ## What it is
 
